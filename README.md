@@ -12,36 +12,36 @@ Algoritmo:
 Se utiliza la biblioteca "os" para definir rutas de archivos y verificar su existencia.
 
 1. Mostrar un menú principal con las opciones disponibles:
-   • Consultar videojuegos.
-   • Agregar un nuevo videojuego.
-   • Consultar historial.
+      • Consultar videojuegos.
+      • Agregar un nuevo videojuego.
+      • Consultar historial.
 
-2. Si el usuario selecciona consultar videojuegos:
-   • Leer los videojuegos disponibles en el archivo.
-   • Preguntar al usuario sus preferencias:
-      - Género del videojuego.
-      - Plataforma.
-      - Nivel de dificultad.
-      - Duración aproximada.
-      - Horas disponibles por semana y duración del periodo de juego.
-   • Guardar las respuestas del usuario.
-   • Comparar las características que busca el usuario con los videojuegos disponibles.
-   • Asignar una puntuación a cada videojuego según las coincidencias: 3 puntos por plataforma, 3 por género, 2 por dificultad y 2 por duración.
-   • Comparar las puntuaciones y seleccionar los videojuegos con la mejor puntuación.
-   • Mostrar las recomendaciones obtenidas.
-   • Preguntar si desea guardar la consulta en el historial.
-   • Si la respuesta es "si", solicitar el nombre del usuario y guardar la información en el archivo correspondiente.
+3. Si el usuario selecciona consultar videojuegos:
+      • Leer los videojuegos disponibles en el archivo.
+      • Preguntar al usuario sus preferencias:
+         - Género del videojuego.
+         - Plataforma.
+         - Nivel de dificultad.
+         - Duración aproximada.
+         - Horas disponibles por semana y duración del periodo de juego.
+      • Guardar las respuestas del usuario.
+      • Comparar las características que busca el usuario con los videojuegos disponibles.
+      • Asignar una puntuación a cada videojuego según las coincidencias: 3 puntos por plataforma, 3 por género, 2 por dificultad y 2 por duración.
+      • Comparar las puntuaciones y seleccionar los videojuegos con la mejor puntuación.
+      • Mostrar las recomendaciones obtenidas.
+      • Preguntar si desea guardar la consulta en el historial.
+      • Si la respuesta es "si", solicitar el nombre del usuario y guardar la información en el archivo correspondiente.
 
-3. Si el usuario selecciona agregar un nuevo videojuego:
-   • Solicitar el nombre del videojuego.
-   • Preguntar su género, plataforma, dificultad y duración.
-   • Guardar la información en el archivo de videojuegos para que esté disponible en futuras consultas.
+4. Si el usuario selecciona agregar un nuevo videojuego:
+      • Solicitar el nombre del videojuego.
+      • Preguntar su género, plataforma, dificultad y duración.
+      • Guardar la información en el archivo de videojuegos para que esté disponible en futuras consultas.
 
-4. Si el usuario selecciona consultar historial:
-   • Verificar si existe un historial guardado.
-   • Si existe, leer y mostrar las consultas anteriores.
-   • Si no existe, informar al usuario que todavía no hay consultas guardadas.
+5. Si el usuario selecciona consultar historial:
+      • Verificar si existe un historial guardado.
+      • Si existe, leer y mostrar las consultas anteriores.
+      • Si no existe, informar al usuario que todavía no hay consultas guardadas.
 
-5. Preguntar si desea regresar al menú principal.
+6. Preguntar si desea regresar al menú principal.
 
-6. Si la respuesta es "si", regresar al menú principal. Si la respuesta es "no", finalizar el programa.
+7. Si la respuesta es "si", regresar al menú principal. Si la respuesta es "no", finalizar el programa.
