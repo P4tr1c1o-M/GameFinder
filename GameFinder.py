@@ -85,8 +85,8 @@ def obtener_duracion(pregunta):
     while True:
         if (duracion <= 0 or duracion > 800):
                 duracion = int(input(
-                "Dame un valor correcto para la duración: "
-                ))
+                    "Dame un valor correcto para la duración: "
+                    ))
         else:
             return duracion
 
@@ -97,14 +97,14 @@ def obtener_semanas():
     Devuelve: semanas
     """
     semanas = int(input(
-    "¿En cuantas semanas quieres terminarlo? "
-    ))
+        "¿En cuantas semanas quieres terminarlo? "
+        ))
 
     while True:
         if semanas <= 0:
             semanas = int(input(
-            "Dame un valor correcto para semanas"
-            ))
+                "Dame un valor correcto para semanas"
+                ))
         else:
             return semanas
 
@@ -190,13 +190,13 @@ def preparar_datos(juegos_recomendados, semanas):
                 horas.split("\n")[i] + " horas" + " " + "(" +
                 str((horas_por_semana(juegos_recomendados[1][i], semanas)))
                 + " " + "horas por semana" + ")\n"
-            )
+                )
     else:
         resultado = (
             resultado + juego + " - " + horas + " horas" + " " + "(" +
             str((horas_por_semana(juegos_recomendados[1][0], semanas)))
             + " horas por semana" + ")\n"  
-        )
+            )
 
     return resultado
 
@@ -246,20 +246,20 @@ def consulta():
         )
     
     dificultad = obtener_dificultad(dificultades, 
-    "¿Qué nivel de dificultad te gustaría? "
-    "¿Facil, Medio, Dificil? "
-    )
+        "¿Qué nivel de dificultad te gustaría? "
+        "¿Facil, Medio, Dificil? "
+        )
     
     duracion = obtener_duracion(
-    "¿Aproximadamente cuantó tiempo quieres dedicarle (horas)? " 
-    "(Solo numero entero) "
-    )
+        "¿Aproximadamente cuantó tiempo quieres dedicarle (horas)? " 
+        "(Solo numero entero) "
+        )
 
     semanas = obtener_semanas()
     
     juegos_recomendados = (
-    suma_puntos(plataforma, genero, dificultad, duracion, videojuegos)
-    )
+        suma_puntos(plataforma, genero, dificultad, duracion, videojuegos)
+        )
 
     resultado = preparar_datos(juegos_recomendados, semanas)
 
@@ -333,7 +333,7 @@ def main():
     if opcion == 1:
         ciclo_de_repeticion(consulta, 
             "¿Quieres hacer otra consulta? (si/no) "
-        )
+            )
 
     elif opcion == 2:
         ciclo_de_repeticion(juego_nuevo, 
