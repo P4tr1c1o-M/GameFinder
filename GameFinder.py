@@ -1,5 +1,4 @@
-"""Bibliotecas"""
-
+# Bibliotecas
 import os
 
 """Listas de catologo de plataformas, generos y dificultades"""
@@ -24,6 +23,7 @@ def leer_archivo(archivo):
     f.close()
     return lineas
 
+
 def crea_matriz_videojuegos(archivo):
     """
     (archivos de texto, ciclos, condicionales, listas anidadas)
@@ -44,6 +44,7 @@ def crea_matriz_videojuegos(archivo):
 
     return videojuegos
 
+
 def obtener_parametro(parametro, pregunta):
     """
     (ciclos anidados, condicionales) 
@@ -56,6 +57,7 @@ def obtener_parametro(parametro, pregunta):
         for opcion in parametro:
             if criterio.lower() == opcion.lower():
                 return opcion
+
 
 def obtener_dificultad(dificultades, pregunta):
     """
@@ -71,6 +73,7 @@ def obtener_dificultad(dificultades, pregunta):
 
         if dificultad in dificultades:
             return dificultad
+
 
 def obtener_duracion(pregunta):
     """
@@ -90,6 +93,7 @@ def obtener_duracion(pregunta):
         else:
             return duracion
 
+
 def obtener_semanas():
     """
     (ciclos, condicionales)
@@ -108,6 +112,7 @@ def obtener_semanas():
         else:
             return semanas
 
+
 def horas_por_semana(duracion, semanas):
     """
     (operadores)
@@ -118,6 +123,7 @@ def horas_por_semana(duracion, semanas):
     horas_por_semana = duracion / semanas
     horas_por_semana = round(horas_por_semana, 2)
     return horas_por_semana
+
 
 def suma_puntos(plataforma, genero, dificultad, 
     duracion, videojuegos):
@@ -156,6 +162,7 @@ def suma_puntos(plataforma, genero, dificultad,
             duracion_juego.append(videojuegos[i][4])
 
     return recomendados, duracion_juego
+
 
 def preparar_datos(juegos_recomendados, semanas):
     """
@@ -200,6 +207,7 @@ def preparar_datos(juegos_recomendados, semanas):
 
     return resultado
 
+
 def escribir_archivo(archivo, texto, forma):
     """
     (archivos, bibliotecas)
@@ -213,6 +221,7 @@ def escribir_archivo(archivo, texto, forma):
     f.write(texto)
     f.close()
 
+
 def ciclo_de_repeticion(funcion, pregunta):
     """
     (ciclos)
@@ -225,6 +234,7 @@ def ciclo_de_repeticion(funcion, pregunta):
         respuesta = input(
             pregunta
             ).capitalize().lower()
+
 
 def consulta():
     """
@@ -279,6 +289,7 @@ def consulta():
             escribir_archivo("Historial.txt", texto, "w")
         print("¡Historial guardado!\n")
 
+
 def obtener_juego():
     """
     (strings)
@@ -310,11 +321,13 @@ def obtener_juego():
     texto = "\n" + texto
     return texto
 
+
 def juego_nuevo():
     """Llamado de funciones para agregar un juego nuevo"""
     texto = obtener_juego()
     escribir_archivo("Juegos.txt", texto, "a")
     print("¡Juego guardado con exito!\n")
+
 
 def main():
     """
@@ -352,6 +365,7 @@ def main():
 
     else:
         print("Opción no valida\n")
+
 
 ciclo_de_repeticion(main, 
     "¿Deseas volver al menu principal? (si/no) "
