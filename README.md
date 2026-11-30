@@ -25,12 +25,13 @@ Algoritmo:
      - Plataforma.
      - Nivel de dificultad.
      - Duración aproximada.
-     - Horas disponibles por semana y duración del periodo de juego.
+     - Número de semanas en las que desea terminar el videojuego.
    - Guardar las respuestas del usuario.
    - Comparar las características que busca el usuario con los videojuegos disponibles.
    - Asignar una puntuación a cada videojuego según las coincidencias: 3 puntos por plataforma, 3 por género, 2 por dificultad y 2 por duración.
    - Comparar las puntuaciones y seleccionar los videojuegos con la mejor puntuación.
-   - Mostrar las recomendaciones obtenidas.
+   - Calcular las horas que el usuario deberá dedicar por semana para terminar cada videojuego recomendado.
+   - Mostrar las recomendaciones obtenidas junto con su duración y las horas de juego necesarias por semana.
    - Preguntar si desea guardar la consulta en el historial.
    - Si la respuesta es "si", solicitar el nombre del usuario y guardar la información en el archivo correspondiente.
    - Guarda el historial en un nuevo archivo llamado "Historial.txt".
